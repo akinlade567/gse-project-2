@@ -1,6 +1,8 @@
 import csv
 import os
 
+import utils.transport
+import utils.session
 # ==================== FUNCTIONS FOR TASK 3 ====================
 def calculate_total(data):
     """Calculate the total sum of numerical data"""
